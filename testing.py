@@ -1,0 +1,8 @@
+print ('im learning python :D')
+print ('yipee')
+print ('i need to learn more commands')
+print ('and i want to make a game maybe')
+print ('hardwork=succes *hopefully*')
+player = input('do you think i can do it?')
+player = input ('are you sure abt that?')
+player = input ('lets give it a shot ok?')
